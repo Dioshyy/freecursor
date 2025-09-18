@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "freecursor",
+	"version": "${version}",
+	"name": "FreeCursor",
+	"description": "Toggle a free-floating mouse cursor in-game with a single keybind.",
+	"authors": [
+		"Dioshy"
+	],
+	"contact": {
+		"homepage": "https://github.com/Dioshyy/freecursor",
+		"sources": "https://github.com/Dioshyy/freecursor",
+		"issues": "https://github.com/Dioshyy/freecursor/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/freecursor/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dioshy.freecursor.FreeCursorClient"
+		]
+	},
+	"mixins": [
+		"freecursor.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+	}
+}
